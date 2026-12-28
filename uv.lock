@@ -7,7 +7,7 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-12-21T01:17:57.917009Z"
+exclude-newer = "2026-12-21T07:56:17.259697Z"
 exclude-newer-span = "P7D"
 
 [options.exclude-newer-package]
@@ -140,7 +140,7 @@ wheels = [
 
 [[package]]
 name = "geometry"
-version = "0.4.0"
+version = "0.5.0"
 source = { registry = "https://ry-yoshida-dev.github.io/python-index/simple/" }
 dependencies = [
     { name = "array-type" },
@@ -152,9 +152,9 @@ dependencies = [
     { name = "shapely" },
     { name = "units" },
 ]
-sdist = { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.4.0/geometry-0.4.0.tar.gz", hash = "sha256:1d88440b66f1fb7f9f99413a33ed48c051f2534d5756f518c9d38b9ced093773" }
+sdist = { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.5.0/geometry-0.5.0.tar.gz", hash = "sha256:4d90e9cf220d5c5820dd447e3dd1330454a827ea8b83c35fd509061eb57eaf10" }
 wheels = [
-    { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.4.0/geometry-0.4.0-py3-none-any.whl", hash = "sha256:4cb8d21dbf4692b21c28c0d00c2dbef968786a0baf1c1c89622087739d7d178e" },
+    { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.5.0/geometry-0.5.0-py3-none-any.whl", hash = "sha256:15ec24eb0d6bc18d045bbd497cd74192d0c6f1fb4d3f96fb3bd960b59f0bd4fc" },
 ]
 
 [[package]]

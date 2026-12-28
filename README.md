@@ -16,6 +16,10 @@ them back to the original region. It is the segmentation counterpart of
 | Semantic label map | `<stem>.png` per image + `classes.txt` | 8/16-bit PNG, `0` background, class id plus one elsewhere |
 
 Polygons drop holes; use `CocoMaskEncoding.RUN_LENGTH` for lossless COCO export.
+
+The classes of COCO panoptic, ADE20K and Cityscapes are the enums `CocoPanopticClass`, `Ade20kClass` and
+`CityscapesClass`; see [dataset_classes](src/segmentation_format/dataset_classes/README.md).
+
 See [src/segmentation_format](src/segmentation_format/README.md) for the package layout.
 
 ## Installation

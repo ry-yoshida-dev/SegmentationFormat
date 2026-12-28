@@ -22,6 +22,7 @@ dependencies = [
     "opencv-contrib-python>=4.10",
     "geometry>=0.2.2",
     "file-handler>=0.3.1",
+    "object-detection-format>=0.3.0",
 ]
 
 [project.urls]
@@ -59,7 +60,7 @@ extend-immutable-calls = ["segmentation_format.mask.MaskPolygonizer"]
 
 [tool.uv]
 exclude-newer = "7 days"
-exclude-newer-package = {array-type = false, cartesian-axis-3d = false, file-handler = false, geometry = false, handedness-rotation = false, rotation = false, units = false}
+exclude-newer-package = {array-type = false, cartesian-axis-3d = false, file-handler = false, geometry = false, handedness-rotation = false, object-detection-format = false, rotation = false, units = false}
 
 [[tool.uv.index]]
 name = "ry-yoshida-dev"
@@ -68,3 +69,4 @@ url = "https://ry-yoshida-dev.github.io/python-index/simple/"
 [tool.uv.sources]
 file-handler = {index = "ry-yoshida-dev"}
 geometry = {index = "ry-yoshida-dev"}
+object-detection-format = {index = "ry-yoshida-dev"}

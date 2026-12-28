@@ -1,6 +1,5 @@
 from pathlib import Path
 
-import cv2
 import numpy as np
 
 from ...annotation import AnnotationDataset, ImageAnnotation
@@ -92,6 +91,8 @@ class SemanticMaskWriter(PerImageAnnotationWriter):
         RuntimeError
             If OpenCV fails to encode the PNG.
         """
+        import cv2  # Loaded on use: importing the dataset classes must not load OpenCV.
+
         is_encoded, encoded_png = cv2.imencode(".png", self.build_label_map(image, dataset))
         if not is_encoded:
             raise RuntimeError(f"failed to encode the label map of {image.image_path}")
